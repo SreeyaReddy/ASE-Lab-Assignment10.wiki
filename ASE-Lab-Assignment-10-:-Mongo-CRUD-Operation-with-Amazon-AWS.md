@@ -2,7 +2,7 @@
 
 ## Objective
 
-The main aim of this tutorial is to develop REST services for CRUD operation in MongoDB, this REST service is used in web application which contains Admin Login, Employee Registration, Home page where admin can view list of employees and also admin can update/delete details. This application has to be deployed in Amazon AWS. 
+The main aim of this tutorial is to develop REST services for CRUD operation in MongoDB, this REST service is used in web application which contains  Login,Registration,Home page where admin can view list of users and also admin can update/delete details. This application has to be deployed in Amazon AWS. 
 
 ## Softwares/Tools Used
 
