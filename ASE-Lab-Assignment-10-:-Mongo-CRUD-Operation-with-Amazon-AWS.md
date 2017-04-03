@@ -20,6 +20,12 @@ The Backend for the project is done using Eclipse IDE, A rest Service is created
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/1.PNG)
 
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/1.1.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/1.2.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/1.3.PNG)
+
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/2.PNG)
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/3.PNG)
