@@ -15,3 +15,17 @@ This Project integrates REST service and MongoDB. The Application demonstrates h
 ## Frontend & Backend
 
 The Backend for the project is done using Eclipse IDE, A rest Service is created to perform Delete,Update, read and Write operation into the MongoDB. The Front end is implemented using HTML and JavaScript on WebStorm and run on the localhost browser of the webstorm
+
+## Wireframes
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/1.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/2.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/3.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/4.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/5.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/6.PNG)
