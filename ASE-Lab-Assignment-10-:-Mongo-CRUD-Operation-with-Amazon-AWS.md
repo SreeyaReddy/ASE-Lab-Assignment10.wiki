@@ -1,0 +1,17 @@
+# Mongo CRUD Operation with Amazon AWS
+
+## Objective
+
+The main aim of this tutorial is to develop REST services for CRUD operation in MongoDB, this REST service is used in web application which contains Admin Login, Employee Registration, Home page where admin can view list of employees and also admin can update/delete details. This application has to be deployed in Amazon AWS. 
+
+## Softwares/Tools Used
+
+Mongo DB, Amazon AWS, Eclipse, JSP, HTML, Java, CSS, Tomcat 
+
+## MongoDB CRUD
+
+This Project integrates REST service and MongoDB. The Application demonstrates how REST services can be used to Create Read Update and Delete (CRUD operations).
+
+## Frontend & Backend
+
+The Backend for the project is done using Eclipse IDE, A rest Service is created to perform Delete,Update, read and Write operation into the MongoDB. The Front end is implemented using HTML and JavaScript on WebStorm and run on the localhost browser of the webstorm
