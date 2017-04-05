@@ -35,3 +35,7 @@ The Backend for the project is done using Eclipse IDE, A rest Service is created
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/5.PNG)
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/6.PNG)
+
+## Amazon AWS Link for this application:
+
+http://restsampleapp.j83thxptjm.us-west-2.elasticbeanstalk.com/restlab6app/mtoyservice
