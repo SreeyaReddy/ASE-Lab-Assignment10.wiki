@@ -36,6 +36,34 @@ The Backend for the project is done using Eclipse IDE, A rest Service is created
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/6.PNG)
 
-## Amazon AWS Link for this application:
+## Output Screenshots
+
+### Registration:
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/register.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/register1.PNG)
+
+Login:
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/login.PNG)
+
+Student Registraton Details Page:
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/users2.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/mlab.PNG)
+
+Update Student Details:
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/update1.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/update2.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/mlab1.PNG)
+
+
+
+## Amazon AWS Link for this application
 
 http://restsampleapp.j83thxptjm.us-west-2.elasticbeanstalk.com/restlab6app/mtoyservice
