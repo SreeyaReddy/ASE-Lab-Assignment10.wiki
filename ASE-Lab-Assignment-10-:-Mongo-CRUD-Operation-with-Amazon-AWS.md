@@ -62,7 +62,15 @@ Update Student Details:
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/mlab1.PNG)
 
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/mlab2.PNG)
 
+Delete Student Details:
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/delete.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/delete1.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment10/blob/master/Documentation/delete2.PNG)
 
 ## Amazon AWS Link for this application
 
